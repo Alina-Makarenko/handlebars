@@ -1,0 +1,18 @@
+ul{
+    list-style: none;
+    outline: 1px solid red;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+}
+.item{
+    flex-basis: calc((100% -60px) /3);
+    padding: 20px;
+    outline: 1px solid gold;
+    box-shadow:  2px 2px 5px 5px gray
+
+}
+
+
+/*# sourceMappingURL=/stule.65172b67.css.map */
